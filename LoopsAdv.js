@@ -16,6 +16,7 @@ console.log(sum(500));
 console.log(sum(5.5));
 console.log(sum(5.55));
 console.log(sum("Five"));
+console.log(sum("5"));
 console.log(sum("Five and 5"));
 
 // TODO: Create a function called ‘factorial’ that takes in a number as a parameter. The function will print the factorial of the entered number, e.g. factorial(4) ->4*3*2*1 //output 24
@@ -55,11 +56,35 @@ console.log(funkyMath(94, 4, 49, 9));
 // TODO: Create a loop that will remove all the odd numbers fromthe array andaddthem to a new array. Use the current array [1, 2 , 33, 45, 6,44]. Bonus: Make sure to arrange them from smallest
 const currentArray = [1, 2, 33, 45, 6, 44]
 let oddArray = []
-for (let i = 0; i < currentArray.length-1; i++) {
+let evenArray = []
+for (let i = 0; i < currentArray.length; i++) {
   if ((currentArray[i] % 2) != 0 ){
-    oddArray[i] = currentArray[i]
+    oddArray.push(currentArray[i])
+  } else if ((currentArray[i] % 2) == 0) {
+    evenArray.push(currentArray[i])
   }
 }
 console.log(oddArray);
+console.log(evenArray);
+
+// TODO: Create an object called ‘me’ with properties of first name, last name, age, favourite colour, dream car
+let me = {
+  firstName: "Nicholas",
+  lastName: "Wolfaardt",
+  age: 22,
+  favouriteColour: "Blue",
+  dreamCar: "Ford Mustang"
+}
+console.log(me);
+
+// TODO: Create and add a new property and value of ‘favourite food’ to the object.
+me.favouriteFood = "Pizza"
+console.log(me);
+
+// TODO: . Now delete the age property from the object.
+delete me.age
+console.log(me);
+
+
 
 
